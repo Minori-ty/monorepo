@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "declarationMap": false,
+    "esModuleInterop": true,
+    "verbatimModuleSyntax": true,
+    /* JSX for Vue (.vue files handled by vue-tsc / vite plugin) */
+    "jsx": "preserve",
+    /* Linting */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    /* @ path alias — resolved at build time by vite-tsconfig-paths */
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    },
+    "types": [
+      "vite/client",
+      "vue"
+    ],
+    "rootDir": "./src",
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.vue",
+    "src/**/*.d.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

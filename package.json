@@ -1,0 +1,26 @@
+{
+    "name": "@nhentai/root",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "turbo run build",
+        "dev": "turbo run dev",
+        "typecheck": "turbo run typecheck",
+        "clean": "turbo run clean",
+        "build:utils": "pnpm --filter @nhentai/utils run build",
+        "build:ui": "pnpm --filter @nhentai/ui run build",
+        "dev:web": "pnpm --filter @nhentai/web run dev"
+    },
+    "packageManager": "pnpm@11.8.0",
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "11.8.0",
+            "onFail": "download"
+        }
+    },
+    "devDependencies": {
+        "turbo": "^2.9.18"
+    }
+}

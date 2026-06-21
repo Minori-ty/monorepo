@@ -1,0 +1,28 @@
+{
+    "name": "@nhentai/utils",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "build": "tsdown",
+        "dev": "tsdown --watch",
+        "typecheck": "tsc --noEmit",
+        "clean": "rm -rf dist"
+    },
+    "main": "./dist/index.mjs",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.mts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.mts",
+            "import": "./dist/index.mjs"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "devDependencies": {
+        "tsdown": "^0.22.3",
+        "typescript": "^6.0.3",
+        "unrun": "^0.3.1"
+    }
+}
