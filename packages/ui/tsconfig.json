@@ -20,10 +20,6 @@
         "./src/*"
       ]
     },
-    "types": [
-      "vite/client",
-      "vue"
-    ],
     "rootDir": "./src",
   },
   "include": [

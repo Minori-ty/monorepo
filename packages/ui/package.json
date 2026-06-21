@@ -3,8 +3,6 @@
     "version": "0.1.0",
     "type": "module",
     "scripts": {
-        "build:types": "vue-tsc --declaration --emitDeclarationOnly --outDir dist",
-        "build:js": "vite build",
         "build": "vite build",
         "dev": "vite build --watch",
         "typecheck": "vue-tsc --noEmit",
@@ -17,7 +15,8 @@
         ".": {
             "types": "./dist/index.d.ts",
             "import": "./dist/index.mjs"
-        }
+        },
+        "./ui.css": "./dist/ui.css"
     },
     "files": [
         "dist"
